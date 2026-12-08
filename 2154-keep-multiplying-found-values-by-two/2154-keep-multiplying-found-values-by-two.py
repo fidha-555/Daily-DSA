@@ -1,5 +1,8 @@
 class Solution:
-    def findFinalValue(self, nums: List[int], original: int) -> int:
+    def findFinalValue(self, nums: list[int], original: int) -> int:
         while original in nums:
-            original = original * 2
+            original = original* 2
         return original
+        
+
+        
